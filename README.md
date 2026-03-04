@@ -1,16 +1,23 @@
-## Hi there 👋
+# Vishal Baliyan
 
-<!--
-**vishal-baliyan-vlsi/vishal-baliyan-vlsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring VLSI & Physical Design Engineer
 
-Here are some ideas to get you started:
+## Core Interests
+- CMOS Device Physics
+- RTL Design (Verilog HDL)
+- Digital IC Implementation Flow
+- Physical Design Concepts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Stack
+- Verilog HDL
+- TCL
+- Linux
+- Digital Design Fundamentals
+
+## Current Focus
+- Strengthening RTL design portfolio
+- Building structured Verilog projects
+- Understanding RTL-to-GDSII flow
+
+## Connect With Me
+LinkedIn: linkedin.com/in/vishal-baliyan-78b184339
